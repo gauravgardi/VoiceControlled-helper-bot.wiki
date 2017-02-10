@@ -25,6 +25,7 @@ The following components were used by me to implement the project :-
 ### Additional Features for Development
 
 My aim was to enhance my cousin's ability to realize his treasure of innovations through one more tool - Robotics and enhance his curiosity. As a further step, I sent him pictures of individual components used in the project and tagged each picture with the name of the component and some links about the basic working and applications of the component. This last step is very important for him to realize the world of robotics and the how complex things could be achieved using it. 
+> UPDATE : Wireless Gesture control and RC control is also added to the features. Please check corresponding Repositories for the code.
 
 > Note: This project is a DIY project for the purpose of motivating kid engineers and helping them get acquainted to the world of robotics. Any suggestion to improve the implementation of the project or otherwise, which can help enhance the purpose is welcome. 
 
